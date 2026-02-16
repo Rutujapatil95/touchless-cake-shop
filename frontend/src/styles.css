@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fff8f5;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  padding: 40px;
+}

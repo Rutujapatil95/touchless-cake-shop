@@ -1,0 +1,144 @@
+.cart-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff6f0, #ffe3e3);
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+.cart-container {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(18px);
+  border-radius: 25px;
+  padding: 40px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.12);
+  animation: fadeIn 0.4s ease;
+}
+
+.cart-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* CART ITEMS */
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-item {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  background: white;
+  padding: 18px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.cart-item:hover {
+  transform: translateY(-4px);
+}
+
+.cart-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.item-info h3 {
+  margin: 0 0 8px;
+}
+
+.address {
+  font-size: 12px;
+  color: #555;
+}
+
+/* SUMMARY */
+.cart-summary {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.cart-summary h2 {
+  color: #ff5722;
+}
+
+/* HEARD */
+.heard {
+  margin-top: 15px;
+  color: #555;
+}
+
+/* VOICE */
+.voice-active {
+  margin-top: 10px;
+  color: #2ecc71;
+  font-weight: 600;
+}
+
+/* CHECKOUT */
+.checkout-btn {
+  margin-top: 25px;
+  width: 100%;
+  padding: 16px;
+  border-radius: 18px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(45deg, #ff9800, #ff5722);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* EMPTY CART */
+.empty-cart {
+  text-align: center;
+}
+
+.empty-cart button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  border-radius: 14px;
+  border: none;
+  background: #ff9800;
+  color: white;
+  cursor: pointer;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .cart-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cart-item img {
+    width: 100%;
+    height: auto;
+  }
+}

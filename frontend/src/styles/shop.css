@@ -1,0 +1,212 @@
+/* =========================
+   GLOBAL
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #fafafa;
+  color: #222;
+  overflow-y: auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+  padding: 16px 40px;
+  background: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* =========================
+   PAGE
+========================= */
+.page {
+  padding: 24px 40px;
+}
+
+/* =========================
+   FILTER BAR
+========================= */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 14px 18px;
+  background: #ffffff;
+  border-radius: 12px;
+  margin-bottom: 28px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  font-size: 14px;
+}
+
+/* =========================
+   CAKE GRID
+========================= */
+.cake-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+/* =========================
+   CAKE CARD
+========================= */
+.cake-card {
+  position: relative; /* REQUIRED for badge */
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 12px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cake-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   CAKE IMAGE
+========================= */
+.cake-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  background: #f0f0f0;
+}
+
+/* =========================
+   BADGE
+========================= */
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #2e7d32;
+  color: #ffffff;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 6px;
+  z-index: 2;
+}
+
+/* =========================
+   CARD CONTENT
+========================= */
+.cake-card h4 {
+  margin: 12px 0 6px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.price {
+  font-weight: 700;
+  color: #000;
+}
+
+.mrp {
+  text-decoration: line-through;
+  color: #999999;
+}
+
+.off {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+/* =========================
+   RATING
+========================= */
+.rating {
+  margin-top: 10px;
+  background: #4caf50;
+  color: #ffffff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+/* =========================
+   DETAILS PAGE
+========================= */
+.details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  padding: 40px;
+}
+
+.details img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px;
+}
+
+.details h2 {
+  margin-top: 0;
+  font-size: 26px;
+}
+
+.details p {
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+/* =========================
+   ADD TO CART BUTTON
+========================= */
+.cart-btn {
+  margin-top: 20px;
+  padding: 14px 32px;
+  background: #ff6f61;
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.cart-btn:hover {
+  background: #e85b4f;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+  .details {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+
+  .page {
+    padding: 20px;
+  }
+
+  .header {
+    padding: 16px 20px;
+  }
+}

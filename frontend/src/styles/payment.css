@@ -1,0 +1,100 @@
+.payment-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff7f0, #ffe0e6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.payment-card {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(20px);
+  border-radius: 25px;
+  padding: 35px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.12);
+  animation: fadeIn 0.4s ease;
+}
+
+.payment-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.amount-box {
+  background: white;
+  padding: 18px;
+  border-radius: 15px;
+  text-align: center;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.amount-box h3 {
+  color: #ff5722;
+  margin-top: 8px;
+}
+
+.voice-active {
+  color: #2ecc71;
+  margin-bottom: 10px;
+}
+
+.heard {
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.section {
+  margin-top: 20px;
+}
+
+.section h4 {
+  margin-bottom: 10px;
+}
+
+.section input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.card-row {
+  display: flex;
+  gap: 10px;
+}
+
+.card-row input {
+  flex: 1;
+}
+
+.section button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 15px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(45deg, #ff9800, #ff5722);
+  color: white;
+  transition: 0.3s;
+}
+
+.section button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.cod-btn {
+  background: #2ecc71 !important;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
